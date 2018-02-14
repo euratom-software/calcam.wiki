@@ -1,5 +1,3 @@
-# Calcam
-
 Welcome to the Calcam GitHub wiki, home of the Calcam documentation.
 
 ## What is Calcam?
