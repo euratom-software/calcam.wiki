@@ -1,4 +1,4 @@
-## Requirements
+## Prerequisites
 
 The following table shows the dependencies for Calcam to work.
 
