@@ -8,7 +8,7 @@ The following table shows the dependencies for Calcam to work.
 | NumPy      | numpy              |                  |           |
 | SciPy      | scipy              |                  |           |
 | MatPlotLib | matplotlib         |                  |           |
-| VTK        | vtk                | 5.10 - 7.1       | * VTK must be built with Qt support and python wrapping.         |
+| VTK        | vtk                | 5.10 - 7.1       | * Must be built with Qt support.         |
 | OpenCV     | cv2                | 2.4 - 3.0        | * Fisheye model calibration only available when using 3.0+ |
 | PyQt       | PyQt4 or PyQt5     | 4.X - 5.X        |           |
 
