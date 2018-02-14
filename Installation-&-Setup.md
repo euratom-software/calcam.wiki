@@ -4,7 +4,7 @@ The following table shows the dependencies for Calcam to work.
 
 | Dependancy | import name | Tested versions  | Notes |
 | :---------  |:------------------| :----------------|:---------|
-| Python     |                    |  2.7 - 3.5       | * 64-bit highly recommended.<br>* Saved results created in Python 3.x may not be readable by <br>Calcam under Python 2.x |
+| Python     |                    |  2.7 - 3.5       | * 64-bit highly recommended.<br>* Saved results created in Python 3.x may not be readable by Calcam under Python 2.x |
 | NumPy      | numpy              |                  |           |
 | SciPy      | scipy              |                  |           |
 | MatPlotLib | matplotlib         |                  |           |
