@@ -2,10 +2,11 @@
 
 The following table shows the dependencies for Calcam to work.
 
-| Dependancy | Python import name | Tested versions  | Notes |
+| Dependancy | import name | Tested versions  | Notes |
 | :---------  |:------------------| :----------------|:---------|
 | Python     |                    |  2.7 - 3.5       | * 64-bit highly recommended to avoid running out of memory.<br>* Saved results created in Python 3 may not be readable by <br>Calcam under Python 2. |
-| SciPy      | scipy and numpy    |                  |           |
+| NumPy      | numpy              |                  |           |
+| SciPy      | scipy              |                  |           |
 | MatPlotLib | matplotlib         |                  |           |
 | VTK        | vtk                | 5.10 - 7.1       | * VTK must be built with Qt support and python wrapping.         |
 | OpenCV     | cv2                | 2.4 - 3.0        | * Fisheye model calibration only available when using 3.0+ |
